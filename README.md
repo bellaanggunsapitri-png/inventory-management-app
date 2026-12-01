@@ -2,8 +2,8 @@
 
 > **Identitas mahasiswa**  
 > Nama: `[Bella Anggun Sapitri]` · NPM: `[2371020061]` · Kelas: `[7C]`  · Klompok kompre: `[5]` 
-> Repository GitHub: `[isi tautan setelah diunggah]`  
-> Video tutorial: `[isi tautan Google Drive setelah direkam]`
+> Repository GitHub: `[https://github.com/bellaanggunsapitri-png/inventory-management-app/commits/main/]`  
+> Video tutorial: `[https://drive.google.com/drive/folders/1j9Grut5WlSxBeRG1nVc3xCHv3KZTKjYu?usp=sharing]`
 
 Stockwise adalah aplikasi web untuk mengelola persediaan barang. Aplikasi ini memiliki dashboard, katalog produk, pencatatan barang masuk/keluar, pencarian/filter, ekspor CSV, REST API JSON, database SQLite, dan Docker.
 

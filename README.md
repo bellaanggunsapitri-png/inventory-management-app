@@ -1,7 +1,7 @@
 # Stockwise — Aplikasi Manajemen Inventaris
 
 > **Identitas mahasiswa**  
-> Nama: `[isi nama]` · NIM: `[isi NIM]` · Kelas: `[isi kelas]`  
+> Nama: `[Bella Anggun Sapitri]` · NPM: `[2371020061]` · Kelas: `[7C]`  · Klompok kompre: `[5]` 
 > Repository GitHub: `[isi tautan setelah diunggah]`  
 > Video tutorial: `[isi tautan Google Drive setelah direkam]`
 

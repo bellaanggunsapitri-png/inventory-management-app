@@ -1,0 +1,14 @@
+services:
+  stockwise:
+    build: .
+    container_name: stockwise-inventory
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_PATH: /app/data/inventory.db
+    volumes:
+      - inventory_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  inventory_data:
